@@ -1,0 +1,502 @@
+[
+  {
+    "artist": "Orelsan",
+    "title": "La Terre est ronde",
+    "year": "2011"
+  },
+  {
+    "artist": "IAM",
+    "title": "Je danse le mia",
+    "year": "1993"
+  },
+  {
+    "artist": "Suprême NTM",
+    "title": "Ma Benz",
+    "year": "1998"
+  },
+  {
+    "artist": "MC Solaar",
+    "title": "Bouge de là",
+    "year": "1990"
+  },
+  {
+    "artist": "Oxmo Puccino",
+    "title": "L'enfant seul",
+    "year": "1998"
+  },
+  {
+    "artist": "Nekfeu",
+    "title": "On verra",
+    "year": "2015"
+  },
+  {
+    "artist": "Vald",
+    "title": "Désaccordé",
+    "year": "2018"
+  },
+  {
+    "artist": "Booba",
+    "title": "Boulbi",
+    "year": "2006"
+  },
+  {
+    "artist": "Kery James",
+    "title": "Banlieusards",
+    "year": "2008"
+  },
+  {
+    "artist": "Youssoupha",
+    "title": "Menace de mort",
+    "year": "2012"
+  },
+  {
+    "artist": "Diam's",
+    "title": "La Boulette",
+    "year": "2006"
+  },
+  {
+    "artist": "Doc Gynéco",
+    "title": "Viens voir le docteur",
+    "year": "1996"
+  },
+  {
+    "artist": "Bigflo & Oli",
+    "title": "Dommage",
+    "year": "2017"
+  },
+  {
+    "artist": "Roméo Elvis",
+    "title": "Soleil",
+    "year": "2019"
+  },
+  {
+    "artist": "Lorenzo",
+    "title": "Fume à fond",
+    "year": "2017"
+  },
+  {
+    "artist": "Stupeflip",
+    "title": "Stupeflip vite !!!",
+    "year": "2011"
+  },
+  {
+    "artist": "Saez",
+    "title": "Jeune et con",
+    "year": "1999"
+  },
+  {
+    "artist": "Renaud",
+    "title": "Mistral gagnant",
+    "year": "1985"
+  },
+  {
+    "artist": "Jacques Brel",
+    "title": "Ne me quitte pas",
+    "year": "1959"
+  },
+  {
+    "artist": "Georges Brassens",
+    "title": "Les copains d'abord",
+    "year": "1964"
+  },
+  {
+    "artist": "Serge Gainsbourg",
+    "title": "Je t'aime... moi non plus",
+    "year": "1969"
+  },
+  {
+    "artist": "Édith Piaf",
+    "title": "La Vie en rose",
+    "year": "1947"
+  },
+  {
+    "artist": "Charles Aznavour",
+    "title": "La Bohème",
+    "year": "1965"
+  },
+  {
+    "artist": "Léo Ferré",
+    "title": "Avec le temps",
+    "year": "1970"
+  },
+  {
+    "artist": "Jean Ferrat",
+    "title": "La Montagne",
+    "year": "1964"
+  },
+  {
+    "artist": "Manu Chao",
+    "title": "Clandestino",
+    "year": "1998"
+  },
+  {
+    "artist": "Tryo",
+    "title": "L'hymne de nos campagnes",
+    "year": "1998"
+  },
+  {
+    "artist": "Sinsemilia",
+    "title": "Tout le bonheur du monde",
+    "year": "2004"
+  },
+  {
+    "artist": "Dub Inc",
+    "title": "Rudeboy",
+    "year": "2003"
+  },
+  {
+    "artist": "Danakil",
+    "title": "Marley",
+    "year": "2011"
+  },
+  {
+    "artist": "Naâman",
+    "title": "Outta Road",
+    "year": "2013"
+  },
+  {
+    "artist": "Biga Ranx",
+    "title": "Liquid Sunshine",
+    "year": "2016"
+  },
+  {
+    "artist": "Bob Marley & The Wailers",
+    "title": "Three Little Birds",
+    "year": "1977"
+  },
+  {
+    "artist": "Alpha Blondy",
+    "title": "Brigadier Sabari",
+    "year": "1982"
+  },
+  {
+    "artist": "Jimmy Cliff",
+    "title": "The Harder They Come",
+    "year": "1972"
+  },
+  {
+    "artist": "Peter Tosh",
+    "title": "Legalize It",
+    "year": "1976"
+  },
+  {
+    "artist": "Tonton David",
+    "title": "Chacun sa route",
+    "year": "1994"
+  },
+  {
+    "artist": "Raggasonic",
+    "title": "Faut pas me prendre pour un âne",
+    "year": "1995"
+  },
+  {
+    "artist": "Alborosie",
+    "title": "Kingston Town",
+    "year": "2007"
+  },
+  {
+    "artist": "Groundation",
+    "title": "Picture on the Wall",
+    "year": "2001"
+  },
+  {
+    "artist": "Damian Marley",
+    "title": "Welcome to Jamrock",
+    "year": "2005"
+  },
+  {
+    "artist": "Sean Paul",
+    "title": "Get Busy",
+    "year": "2002"
+  },
+  {
+    "artist": "Shaggy",
+    "title": "It Wasn't Me",
+    "year": "2000"
+  },
+  {
+    "artist": "Sublime",
+    "title": "Santeria",
+    "year": "1996"
+  },
+  {
+    "artist": "The Cat Empire",
+    "title": "Hello",
+    "year": "2003"
+  },
+  {
+    "artist": "AC/DC",
+    "title": "Highway to Hell",
+    "year": "1979"
+  },
+  {
+    "artist": "Metallica",
+    "title": "Enter Sandman",
+    "year": "1991"
+  },
+  {
+    "artist": "Nirvana",
+    "title": "Smells Like Teen Spirit",
+    "year": "1991"
+  },
+  {
+    "artist": "Pearl Jam",
+    "title": "Alive",
+    "year": "1991"
+  },
+  {
+    "artist": "Rage Against the Machine",
+    "title": "Killing in the Name",
+    "year": "1992"
+  },
+  {
+    "artist": "System of a Down",
+    "title": "Chop Suey!",
+    "year": "2001"
+  },
+  {
+    "artist": "Linkin Park",
+    "title": "In the End",
+    "year": "2000"
+  },
+  {
+    "artist": "Korn",
+    "title": "Freak on a Leash",
+    "year": "1998"
+  },
+  {
+    "artist": "Slipknot",
+    "title": "Duality",
+    "year": "2004"
+  },
+  {
+    "artist": "Rammstein",
+    "title": "Du hast",
+    "year": "1997"
+  },
+  {
+    "artist": "Deftones",
+    "title": "Change (In the House of Flies)",
+    "year": "2000"
+  },
+  {
+    "artist": "Sepultura",
+    "title": "Roots Bloody Roots",
+    "year": "1996"
+  },
+  {
+    "artist": "Soulfly",
+    "title": "Eye for an Eye",
+    "year": "1998"
+  },
+  {
+    "artist": "Marilyn Manson",
+    "title": "The Beautiful People",
+    "year": "1996"
+  },
+  {
+    "artist": "The Prodigy",
+    "title": "Firestarter",
+    "year": "1996"
+  },
+  {
+    "artist": "Mass Hysteria",
+    "title": "Furia",
+    "year": "1999"
+  },
+  {
+    "artist": "Tagada Jones",
+    "title": "Mort aux cons",
+    "year": "2011"
+  },
+  {
+    "artist": "Bérurier Noir",
+    "title": "Salut à toi",
+    "year": "1985"
+  },
+  {
+    "artist": "Lofofora",
+    "title": "Le fond et la forme",
+    "year": "2003"
+  },
+  {
+    "artist": "Trust",
+    "title": "Antisocial",
+    "year": "1980"
+  },
+  {
+    "artist": "Sex Pistols",
+    "title": "Anarchy in the U.K.",
+    "year": "1976"
+  },
+  {
+    "artist": "The Clash",
+    "title": "London Calling",
+    "year": "1979"
+  },
+  {
+    "artist": "Green Day",
+    "title": "Basket Case",
+    "year": "1994"
+  },
+  {
+    "artist": "Red Hot Chili Peppers",
+    "title": "Californication",
+    "year": "1999"
+  },
+  {
+    "artist": "Foo Fighters",
+    "title": "Everlong",
+    "year": "1997"
+  },
+  {
+    "artist": "Muse",
+    "title": "Uprising",
+    "year": "2009"
+  },
+  {
+    "artist": "Queens of the Stone Age",
+    "title": "No One Knows",
+    "year": "2002"
+  },
+  {
+    "artist": "The White Stripes",
+    "title": "Seven Nation Army",
+    "year": "2003"
+  },
+  {
+    "artist": "The Beatles",
+    "title": "Hey Jude",
+    "year": "1968"
+  },
+  {
+    "artist": "Pink Floyd",
+    "title": "Another Brick in the Wall, Pt. 2",
+    "year": "1979"
+  },
+  {
+    "artist": "Jimi Hendrix",
+    "title": "Purple Haze",
+    "year": "1967"
+  },
+  {
+    "artist": "Supertramp",
+    "title": "The Logical Song",
+    "year": "1979"
+  },
+  {
+    "artist": "Europe",
+    "title": "The Final Countdown",
+    "year": "1986"
+  },
+  {
+    "artist": "Scorpions",
+    "title": "Still Loving You",
+    "year": "1984"
+  },
+  {
+    "artist": "Van Halen",
+    "title": "Jump",
+    "year": "1984"
+  },
+  {
+    "artist": "Kiss",
+    "title": "I Was Made for Lovin' You",
+    "year": "1979"
+  },
+  {
+    "artist": "Eminem",
+    "title": "Lose Yourself",
+    "year": "2002"
+  },
+  {
+    "artist": "Dr. Dre",
+    "title": "Still D.R.E.",
+    "year": "1999"
+  },
+  {
+    "artist": "Snoop Dogg",
+    "title": "Gin and Juice",
+    "year": "1993"
+  },
+  {
+    "artist": "Cypress Hill",
+    "title": "Insane in the Brain",
+    "year": "1993"
+  },
+  {
+    "artist": "Method Man",
+    "title": "Bring the Pain",
+    "year": "1994"
+  },
+  {
+    "artist": "50 Cent",
+    "title": "In da Club",
+    "year": "2003"
+  },
+  {
+    "artist": "Wu-Tang Clan",
+    "title": "C.R.E.A.M.",
+    "year": "1993"
+  },
+  {
+    "artist": "Nas",
+    "title": "N.Y. State of Mind",
+    "year": "1994"
+  },
+  {
+    "artist": "The Notorious B.I.G.",
+    "title": "Juicy",
+    "year": "1994"
+  },
+  {
+    "artist": "2Pac",
+    "title": "California Love",
+    "year": "1995"
+  },
+  {
+    "artist": "OutKast",
+    "title": "Hey Ya!",
+    "year": "2003"
+  },
+  {
+    "artist": "Gorillaz",
+    "title": "Feel Good Inc.",
+    "year": "2005"
+  },
+  {
+    "artist": "Daft Punk",
+    "title": "One More Time",
+    "year": "2000"
+  },
+  {
+    "artist": "Justice",
+    "title": "D.A.N.C.E.",
+    "year": "2007"
+  },
+  {
+    "artist": "The Blaze",
+    "title": "Territory",
+    "year": "2017"
+  },
+  {
+    "artist": "Petit Biscuit",
+    "title": "Sunset Lover",
+    "year": "2015"
+  },
+  {
+    "artist": "Fakear",
+    "title": "La Lune Rousse",
+    "year": "2014"
+  },
+  {
+    "artist": "Odesza",
+    "title": "Say My Name",
+    "year": "2014"
+  },
+  {
+    "artist": "Phoenix",
+    "title": "1901",
+    "year": "2009"
+  }
+]
